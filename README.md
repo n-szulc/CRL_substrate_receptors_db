@@ -9,6 +9,7 @@ This programming-friendly dataset catalogs **267 substrate receptors of cullinâ€
   - [The "Semicolon & Ampersand" Logic](#the-semicolon--ampersand-logic)
   - [How to Cite](#how-to-cite)
   - [Contact](#contact)
+  - [Acknowledgments](#acknowledgments)
 
 -----
 
@@ -141,3 +142,7 @@ For questions, corrections, or additions to the database, please contact the aut
   * **Wojciech Pokrzywa:** wpokrzywa@iimcb.gov.pl
 
 See also [pokrzywalab.com](https://pokrzywalab.com)
+
+## Acknowledgments
+
+This work was funded by the National Science Centre, Poland (OPUS grant 2024/53/B/NZ3/02882).
